@@ -2,7 +2,7 @@
 name: portais-ipc
 description: "Use for InforEstudante/Moodle watch: daily check, alerts."
 version: 1.0.0
-author: Francisco Moniz + Hermes Agent
+author: Francisco Moniz (franzmoniz), Hermes Agent
 license: MIT
 metadata:
   hermes:
